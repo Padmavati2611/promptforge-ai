@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PromptForge AI - Prompt Optimization & Multi-LLM Platform</title>
+  <meta name="description" content="Build better prompts with AI. Compare GPT-4, Claude, Gemini, and Llama responses. AI-powered prompt engineering platform." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="bgCanvas" class="fixed inset-0 pointer-events-none z-0"></canvas>
+
+  <!-- ===== LANDING PAGE ===== -->
+  <div id="landingPage">
+    <!-- Nav -->
+    <nav class="landing-nav">
+      <div class="nav-inner">
+        <div class="nav-logo">
+          <div class="logo-icon"><i class="fas fa-bolt"></i></div>
+          <span class="logo-text">PromptForge AI</span>
+        </div>
+        <div class="nav-links">
+          <a href="#features">Features</a>
+          <a href="#workflow">Workflow</a>
+          <a href="#testimonials">Testimonials</a>
+          <button class="btn-ghost" onclick="showDashboard()"><i class="fas fa-right-to-bracket"></i> Dashboard</button>
+        </div>
+        <button class="nav-mobile-toggle" onclick="toggleMobileNav()"><i class="fas fa-bars"></i></button>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-glow-1"></div>
+      <div class="hero-glow-2"></div>
+      <div class="hero-glow-3"></div>
+      <div class="hero-content">
+        <div class="hero-badge"><i class="fas fa-sparkles"></i> AI-Powered Prompt Engineering Platform</div>
+        <h1 class="hero-title"><span class="neon-text">Build Better Prompts</span><br /><span>with AI Intelligence</span></h1>
+        <p class="hero-desc"><span id="typewriter"></span><span class="typing-cursor">&nbsp;</span></p>
+        <div class="hero-btns">
+          <button class="btn-primary" onclick="showDashboard()"><span>Get Started Free</span> <i class="fas fa-arrow-right"></i></button>
+          <button class="btn-secondary" onclick="showDashboard()"><i class="fas fa-bolt"></i> Launch Dashboard</button>
+        </div>
+        <div class="hero-preview">
+          <div class="preview-inner">
+            <div class="preview-placeholder">
+              <i class="fas fa-chart-line"></i>
+              <span>AI Analytics Dashboard Preview</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="section">
+      <div class="section-inner">
+        <div class="section-header">
+          <h2><span class="neon-text">Powerful Features</span></h2>
+          <p>Everything you need to build, test, and optimize AI prompts</p>
+        </div>
+        <div class="features-grid">
+          <div class="glass-card feat-card"><div class="feat-icon" style="background: linear-gradient(135deg, rgba(99,102,241,0.2),rgba(168,85,247,0.2))"><i class="fas fa-wand-magic-sparkles"></i></div><h3>AI Prompt Optimizer</h3><p>Transform weak prompts into powerful, context-rich instructions with advanced AI.</p></div>
+          <div class="glass-card feat-card"><div class="feat-icon" style="background: linear-gradient(135deg, rgba(99,102,241,0.2),rgba(168,85,247,0.2))"><i class="fas fa-code-compare"></i></div><h3>Multi-LLM Comparison</h3><p>Compare responses from GPT-4, Claude, Gemini, and Llama side by side.</p></div>
+          <div class="glass-card feat-card"><div class="feat-icon" style="background: linear-gradient(135deg, rgba(99,102,241,0.2),rgba(168,85,247,0.2))"><i class="fas fa-shield-halved"></i></div><h3>Safety Detection</h3><p>Advanced hallucination detection and trust scoring for reliable outputs.</p></div>
+          <div class="glass-card feat-card"><div class="feat-icon" style="background: linear-gradient(135deg, rgba(99,102,241,0.2),rgba(168,85,247,0.2))"><i class="fas fa-chart-simple"></i></div><h3>Quality Analytics</h3><p>Deep analytics on response quality, accuracy, and model performance.</p></div>
+          <div class="glass-card feat-card"><div class="feat-icon" style="background: linear-gradient(135deg, rgba(99,102,241,0.2),rgba(168,85,247,0.2))"><i class="fas fa-diagram-project"></i></div><h3>Agent Workflows</h3><p>Visual AI agent pipeline showing prompt optimization to final scoring.</p></div>
+          <div class="glass-card feat-card"><div class="feat-icon" style="background: linear-gradient(135deg, rgba(99,102,241,0.2),rgba(168,85,247,0.2))"><i class="fas fa-microphone"></i></div><h3>Voice Input</h3><p>Speak your prompts with built-in speech-to-text capability.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Workflow -->
+    <section id="workflow" class="section">
+      <div class="section-inner">
+        <div class="section-header">
+          <h2><span class="neon-text">AI Agent Workflow</span></h2>
+          <p>Powered by a multi-agent system working in harmony</p>
+        </div>
+        <div class="workflow-container">
+          <div class="workflow-line"></div>
+          <div class="workflow-grid">
+            <div class="glass-card workflow-card"><div class="wf-icon" style="background: linear-gradient(135deg, #6366f1, #9333ea)"><i class="fas fa-wand-magic-sparkles"></i><div class="wf-glow" style="background: linear-gradient(135deg, #6366f1, #9333ea)"></div></div><h3>Prompt Optimizer Agent</h3><p>AI analyzes and rewrites your prompt for maximum effectiveness.</p></div>
+            <div class="glass-card workflow-card"><div class="wf-icon" style="background: linear-gradient(135deg, #06b6d4, #2563eb)"><i class="fas fa-robot"></i><div class="wf-glow" style="background: linear-gradient(135deg, #06b6d4, #2563eb)"></div></div><h3>LLM Analyzer Agent</h3><p>Queries multiple AI models simultaneously for diverse responses.</p></div>
+            <div class="glass-card workflow-card"><div class="wf-icon" style="background: linear-gradient(135deg, #10b981, #0d9488)"><i class="fas fa-shield-check"></i><div class="wf-glow" style="background: linear-gradient(135deg, #10b981, #0d9488)"></div></div><h3>Hallucination Checker</h3><p>Verifies facts, detects errors, and ensures safety compliance.</p></div>
+            <div class="glass-card workflow-card"><div class="wf-icon" style="background: linear-gradient(135deg, #f59e0b, #ea580c)"><i class="fas fa-star"></i><div class="wf-glow" style="background: linear-gradient(135deg, #f59e0b, #ea580c)"></div></div><h3>Final Scoring Agent</h3><p>Ranks responses by quality scores and recommends the best model.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="section">
+      <div class="section-inner">
+        <div class="section-header">
+          <h2><span class="neon-text">Trusted by Innovators</span></h2>
+          <p>From researchers to Fortune 500 teams</p>
+        </div>
+        <div class="testimonials-grid">
+          <div class="glass-card testimonial-card"><div class="t-avatar" style="background: linear-gradient(135deg, #6366f1, #9333ea)">SC</div><div><p class="t-name">Sarah Chen</p><p class="t-role">AI Engineer at Google</p></div><p class="t-text">&ldquo;PromptForge AI revolutionized how our team approaches prompt engineering. The multi-LLM comparison is invaluable.&rdquo;</p></div>
+          <div class="glass-card testimonial-card"><div class="t-avatar" style="background: linear-gradient(135deg, #6366f1, #9333ea)">MR</div><div><p class="t-name">Marcus Rivera</p><p class="t-role">Product Manager at Meta</p></div><p class="t-text">&ldquo;The analytics dashboard gives us insights we never had. Best AI tool we have integrated this year.&rdquo;</p></div>
+          <div class="glass-card testimonial-card"><div class="t-avatar" style="background: linear-gradient(135deg, #6366f1, #9333ea)">PS</div><div><p class="t-name">Priya Sharma</p><p class="t-role">ML Researcher at Stanford</p></div><p class="t-text">&ldquo;Incredible for research! The hallucination detection alone saved us weeks of manual verification.&rdquo;</p></div>
+          <div class="glass-card testimonial-card"><div class="t-avatar" style="background: linear-gradient(135deg, #6366f1, #9333ea)">AT</div><div><p class="t-name">Alex Thompson</p><p class="t-role">CTO at TechStart AI</p></div><p class="t-text">&ldquo;We use it daily for prompt optimization. The quality scoring is remarkably accurate and useful.&rdquo;</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="landing-footer">
+      <div class="section-inner">
+        <div class="footer-grid">
+          <div class="footer-brand"><div class="logo-icon"><i class="fas fa-bolt"></i></div><span class="logo-text">PromptForge AI</span><p>AI-powered prompt optimization and multi-LLM evaluation platform.</p></div>
+          <div class="footer-col"><h4>Product</h4><ul><li><a href="#">Features</a></li><li><a href="#">Pricing</a></li><li><a href="#">API</a></li><li><a href="#">Changelog</a></li></ul></div>
+          <div class="footer-col"><h4>Company</h4><ul><li><a href="#">About</a></li><li><a href="#">Blog</a></li><li><a href="#">Careers</a></li><li><a href="#">Contact</a></li></ul></div>
+          <div class="footer-col"><h4>Legal</h4><ul><li><a href="#">Privacy</a></li><li><a href="#">Terms</a></li><li><a href="#">Security</a></li><li><a href="#">Cookies</a></li></ul></div>
+        </div>
+        <div class="footer-bottom">&copy; 2026 PromptForge AI. All rights reserved.</div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ===== DASHBOARD ===== -->
+  <div id="dashboardPage" style="display:none">
+    <div class="dash-layout">
+      <!-- Sidebar -->
+      <aside id="sidebar" class="sidebar">
+        <div class="sidebar-inner">
+          <div class="sidebar-header">
+            <button class="sidebar-toggle" onclick="toggleSidebar()"><i class="fas fa-chevron-left" id="sidebarChevron"></i></button>
+            <div class="sidebar-logo" onclick="showLanding()">
+              <div class="logo-icon"><i class="fas fa-bolt"></i></div>
+              <span id="sidebarTitle" class="sidebar-title">PromptForge</span>
+            </div>
+            <button class="sidebar-close" onclick="closeMobileSidebar()"><i class="fas fa-xmark"></i></button>
+          </div>
+          <nav class="sidebar-nav">
+            <a class="nav-item active" data-page="dashboard" onclick="switchPage('dashboard')"><i class="fas fa-gauge"></i><span>Dashboard</span><span class="nav-dot"></span></a>
+            <a class="nav-item" data-page="optimizer" onclick="switchPage('optimizer')"><i class="fas fa-wand-magic-sparkles"></i><span>Prompt Optimizer</span><span class="nav-dot"></span></a>
+            <a class="nav-item" data-page="compare" onclick="switchPage('compare')"><i class="fas fa-code-compare"></i><span>LLM Comparison</span><span class="nav-dot"></span></a>
+            <a class="nav-item" data-page="analytics" onclick="switchPage('analytics')"><i class="fas fa-chart-simple"></i><span>Analytics</span><span class="nav-dot"></span></a>
+            <a class="nav-item" data-page="history" onclick="switchPage('history')"><i class="fas fa-clock-rotate"></i><span>History</span><span class="nav-dot"></span></a>
+            <a class="nav-item" data-page="settings" onclick="switchPage('settings')"><i class="fas fa-gear"></i><span>Settings</span><span class="nav-dot"></span></a>
+          </nav>
+          <div class="sidebar-footer">
+            <div class="credits-box">
+              <p>AI Credits</p>
+              <p class="credits-value">2,847</p>
+              <div class="credits-bar"><div class="credits-fill"></div></div>
+            </div>
+          </div>
+        </div>
+      </aside>
+      <div class="sidebar-overlay" onclick="closeMobileSidebar()"></div>
+
+      <!-- Main -->
+      <div class="dash-main">
+        <!-- Navbar -->
+        <header class="dash-navbar">
+          <button class="mobile-menu-btn" onclick="openMobileSidebar()"><i class="fas fa-bars"></i></button>
+          <div class="search-box"><i class="fas fa-search"></i><input type="text" placeholder="Search prompts..." /></div>
+          <div class="nav-actions">
+            <button class="icon-btn" onclick="toggleTheme()"><i id="themeIcon" class="fas fa-sun"></i></button>
+            <div class="notif-wrap">
+              <button class="icon-btn" onclick="toggleNotifs()"><i class="fas fa-bell"></i><span class="notif-dot"></span></button>
+              <div id="notifDropdown" class="notif-dropdown" style="display:none">
+                <div class="notif-header"><h3>Notifications</h3></div>
+                <div class="notif-item unread"><p>GPT-4 analysis complete</p><span>2 min ago</span></div>
+                <div class="notif-item"><p>New prompt template added</p><span>1 hour ago</span></div>
+                <div class="notif-item"><p>Weekly report ready</p><span>3 hours ago</span></div>
+              </div>
+            </div>
+            <div class="user-badge"><div class="user-avatar">U</div><div class="user-info"><p>User</p><span>Pro Plan</span></div></div>
+          </div>
+        </header>
+
+        <!-- Page Content -->
+        <main class="dash-content" id="dashContent">
+          <!-- Dashboard Home -->
+          <div id="page-dashboard" class="page active">
+            <div class="page-header"><h1>AI Dashboard</h1><p>Optimize, compare, and analyze AI prompts</p></div>
+            <div class="stats-grid" id="statsGrid"></div>
+            <div class="dash-grid">
+              <div class="dash-main-col">
+                <div class="glass-card">
+                  <div class="flex-between"><h3><i class="fas fa-wand-magic-sparkles" style="color:#818cf8"></i> AI Prompt Input</h3><button id="voiceBtnMain" class="voice-btn" onclick="toggleVoice(this)"><i class="fas fa-microphone"></i></button></div>
+                  <textarea id="mainPrompt" rows="4" placeholder="Enter your prompt here... Try clicking a template or use the microphone!" oninput="updateCharCount(this)"></textarea>
+                  <div class="flex-between" style="margin-top:1rem"><span class="char-count">0 characters</span><button class="btn-primary" onclick="compareModels()"><i class="fas fa-code-compare"></i> Compare Models</button></div>
+                </div>
+                <div id="mainResults" style="display:none">
+                  <div class="optimizer-section"></div>
+                  <div class="glass-card"><div class="flex-between"><h3><i class="fas fa-wand-magic-sparkles" style="color:#818cf8"></i> Quality Scores</h3><div class="export-wrap"><button class="btn-ghost" onclick="toggleExport(this)"><i class="fas fa-download"></i> Export Scores <i class="fas fa-chevron-down"></i></button><div class="export-dropdown"><button onclick="exportJSON({prompt:'Sample'})"><i class="fas fa-file-code"></i> JSON</button><button onclick="exportTXT('Sample')"><i class="fas fa-file-lines"></i> Text</button><button onclick="exportCSV({prompt:'Sample'})"><i class="fas fa-file-csv"></i> CSV</button></div></div></div><div class="scores-grid" id="scoresGridMain"></div></div>
+                </div>
+              </div>
+              <div class="dash-side-col">
+                <div class="templates-section"></div>
+                <div id="mainSideExtra" style="display:none">
+                  <div class="agent-workflow"></div>
+                  <div class="safety-checks"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Optimizer Page -->
+          <div id="page-optimizer" class="page">
+            <div class="page-header"><h1>AI Prompt Optimizer</h1><p>Transform simple prompts into powerful, context-rich instructions</p></div>
+            <div class="dash-grid">
+              <div class="dash-main-col">
+                <div class="glass-card">
+                  <div class="flex-between"><h3><i class="fas fa-wand-magic-sparkles" style="color:#818cf8"></i> Original Prompt</h3><button class="voice-btn" onclick="toggleVoice(this)"><i class="fas fa-microphone"></i></button></div>
+                  <textarea id="optInput" rows="6" placeholder="Type your prompt here... e.g., 'Tell me about AI'" oninput="updateOptCharCount(this)"></textarea>
+                  <div class="flex-between" style="margin-top:1rem"><span class="char-count">0 chars</span><div class="btn-group"><button class="btn-ghost" onclick="resetOptimizer()"><i class="fas fa-rotate-left"></i> Reset</button><button class="btn-primary" onclick="optimizePrompt()"><i class="fas fa-wand-magic-sparkles"></i> <span id="optBtnText">Optimize Prompt</span></button></div></div>
+                </div>
+                <div id="optResult" style="display:none">
+                  <div class="opt-compare-label"><i class="fas fa-arrow-left-arrow-right"></i><span>Original vs Optimized</span></div>
+                  <div class="opt-compare">
+                    <div class="glass-card opt-original"><h4>Original</h4><p id="optOriginalText"></p></div>
+                    <div class="glass-card opt-optimized"><div class="flex-between"><h4 style="color:#818cf8">Optimized</h4><button class="btn-ghost" onclick="copyOptimized()"><i id="optCopyIcon" class="fas fa-copy"></i></button></div><div id="optOptimizedText" class="opt-text"></div></div>
+                  </div>
+                  <div class="flex-between" style="margin-top:1rem"><div class="opt-tags"><span class="tag tag-green"><span class="dot dot-green"></span> Enhanced</span><span class="tag tag-indigo"><span class="dot dot-indigo"></span> 342 tokens</span><span class="tag tag-amber"><span class="dot dot-amber"></span> +45% quality</span></div><div class="export-wrap"><button class="btn-ghost" onclick="toggleExport(this)"><i class="fas fa-download"></i> Export</button><div class="export-dropdown"><button onclick="exportJSON({optimized:'Sample'})"><i class="fas fa-file-code"></i> JSON</button><button onclick="exportTXT('Sample')"><i class="fas fa-file-lines"></i> Text</button><button onclick="exportCSV({optimized:'Sample'})"><i class="fas fa-file-csv"></i> CSV</button></div></div></div>
+                </div>
+              </div>
+              <div class="dash-side-col">
+                <div class="templates-opt"></div>
+                <div class="glass-card tips-card"><h3>Optimization Tips</h3><ul><li>Be specific about the desired output format</li><li>Provide context about the target audience</li><li>Include examples of desired responses</li><li>Specify tone, style, and constraints</li><li>Break complex requests into steps</li></ul></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Compare Page -->
+          <div id="page-compare" class="page">
+            <div class="page-header"><h1>Multi-LLM Comparison</h1><p>Compare responses from GPT-4, Gemini, Claude, and Llama side by side</p></div>
+            <div class="glass-card">
+              <div class="flex-between"><h3><i class="fas fa-code-compare" style="color:#818cf8"></i> Enter Prompt to Compare</h3><button class="voice-btn" onclick="toggleVoice(this)"><i class="fas fa-microphone"></i></button></div>
+              <textarea id="compareInput" rows="4" placeholder="Enter a prompt to compare across all models..." oninput="updateCompareCount(this)"></textarea>
+              <div class="flex-between" style="margin-top:1rem"><span class="char-count">0 characters</span><div class="btn-group"><button class="btn-primary" onclick="submitCompare()"><i class="fas fa-wand-magic-sparkles"></i> Compare Models</button></div></div>
+            </div>
+            <div id="compareResults" style="display:none">
+              <div class="dash-grid">
+                <div class="dash-main-col">
+                  <div class="llm-grid" id="llmGrid"></div>
+                  <div class="compare-scores"><h3>Quality Scores by Model</h3><div class="scores-grid" id="scoresGridCompare"></div></div>
+                </div>
+                <div class="dash-side-col">
+                  <div class="templates-compare"></div>
+                  <div id="hallucinationChecks"></div>
+                  <div class="glass-card"><h3>Model Details</h3><div class="model-details" id="modelDetails"></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Analytics Page -->
+          <div id="page-analytics" class="page">
+            <div class="page-header flex-between"><div><h1>AI Analytics Dashboard</h1><p>Deep insights into prompt performance and model behavior</p></div><div class="export-wrap"><button class="btn-ghost" onclick="toggleExport(this)"><i class="fas fa-download"></i> Download Report</button><div class="export-dropdown"><button onclick="exportJSON(analyticsData)"><i class="fas fa-file-code"></i> JSON</button><button onclick="exportTXT(JSON.stringify(analyticsData))"><i class="fas fa-file-lines"></i> Text</button><button onclick="exportCSV(analyticsData)"><i class="fas fa-file-csv"></i> CSV</button></div></div></div>
+            <div class="stats-grid" id="analyticsStatsGrid"></div>
+            <div class="glass-card"><div class="flex-between" style="margin-bottom:1.5rem"><h3><i class="fas fa-arrow-trend-up" style="color:#818cf8"></i> Performance Overview</h3></div><div class="charts-grid"><div class="chart-box"><h4>Daily Prompts</h4><canvas id="dailyChart"></canvas></div><div class="chart-box"><h4>Model Performance</h4><canvas id="modelChart"></canvas></div><div class="chart-box"><h4>Response Times (s)</h4><canvas id="responseChart"></canvas></div><div class="chart-box"><h4>Model Usage</h4><canvas id="usageChart"></canvas></div></div></div>
+            <div class="insights-grid">
+              <div class="glass-card"><h3>Model Rankings</h3><div id="rankingsList"></div></div>
+              <div class="glass-card"><h3>Insights</h3><div id="insightsList"></div></div>
+            </div>
+          </div>
+
+          <!-- History Page -->
+          <div id="page-history" class="page">
+            <div class="page-header"><h1>History</h1><p>View your past prompts and comparisons</p></div>
+            <div class="glass-card"><div class="history-list" id="historyList"><div class="history-empty"><i class="fas fa-clock-rotate"></i><p>No history yet. Start optimizing prompts to see them here.</p></div></div></div>
+          </div>
+
+          <!-- Settings Page -->
+          <div id="page-settings" class="page">
+            <div class="page-header"><h1>Settings</h1><p>Manage your account and preferences</p></div>
+            <div class="settings-grid">
+              <div class="glass-card"><h3>Profile</h3><div class="setting-row"><label>Display Name</label><input type="text" value="User" class="setting-input" /></div><div class="setting-row"><label>Email</label><input type="email" value="user@promptforge.ai" class="setting-input" /></div></div>
+              <div class="glass-card"><h3>Preferences</h3><div class="setting-row"><label>Theme</label><select class="setting-input"><option>Dark</option><option>Light</option></select></div><div class="setting-row"><label>Language</label><select class="setting-input"><option>English</option><option>Spanish</option></select></div><div class="setting-row"><label>Notifications</label><label class="toggle"><input type="checkbox" checked /><span class="toggle-slider"></span></label></div></div>
+              <div class="glass-card"><h3>API Keys</h3><div class="setting-row"><label>OpenAI API</label><input type="password" value="sk-xxxxxxxxxxxxxxxx" class="setting-input" /></div><div class="setting-row"><label>Google AI</label><input type="password" value="AIzaxxxxxxxxxxxxxx" class="setting-input" /></div></div>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
